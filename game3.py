@@ -1,7 +1,7 @@
 import pygame
 from sys import exit
 from random import randint, choice
-
+#welcome to pygame
 # Initialize Pygame
 pygame.init()
 screen = pygame.display.set_mode((800, 600))
